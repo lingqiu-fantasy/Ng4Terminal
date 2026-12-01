@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "latestVersion": "1.4.39",
-  "notes": "新增原生模型与音频 ZIP 导入、停止事务、可停止下载及独立的版本回退窗口。更新后首次启动会显示本次更新说明。 完整版优先使用黄盘直链，也可从 GitHub 下载。",
+  "latestVersion": "1.4.43",
+  "notes": "1.4.43 带来水彩深海界面、动态壁纸和背景音乐，修复模组选择错位及游戏退出后启动按钮未刷新的问题。完整版优先从黄盘下载，GitHub 提供备用下载及适配 1.4.40-protogenoi.14 的组件补丁。",
   "downloadPages": [
     {
       "name": "黄盘",
@@ -78,6 +78,22 @@
       "sha256": "4f39c31adee8993b2b4d8c2ed734eced02f5a168cb8b1d4a0c24039bbb2482c9",
       "gitHubTag": "v1.4.39",
       "url": "https://pan.huang1111.cn/f/AoeNTw/Ng4Terminal-1.4.39-win-x64.zip"
+    },
+    {
+      "version": "1.4.43",
+      "fileName": "Ng4Terminal-1.4.43-win-x64.zip",
+      "bytes": 67687822,
+      "sha256": "7dc948bf91a155684e272356d8e39d9a601018de9ecf7de2ea06335bf121f7af",
+      "gitHubTag": "v1.4.43",
+      "url": "https://pan.huang1111.cn/f/vWl7iZ/Ng4Terminal-1.4.43-win-x64.zip"
+    },
+    {
+      "version": "1.4.43",
+      "fileName": "ng4-terminal-component-1.4.40-protogenoi.14-to-1.4.43.zip",
+      "bytes": 788417,
+      "sha256": "5b4826f6c7c6280b4033b49759d063ab66f7645aac4650c2f41c47c1c1ce3fa4",
+      "gitHubTag": "v1.4.43",
+      "fromVersion": "1.4.40-protogenoi.14"
     }
   ]
 }
