@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "latestVersion": "1.4.50",
-  "notes": "1.4.50 支持更多渠道的游戏识别、压缩包扫描和分状态换装，新增绯狱哥特主题，修复游戏内面板点击错位与关闭后菜单光标消失的问题。1.4.43 可使用组件补丁。",
+  "latestVersion": "1.4.43",
+  "notes": "1.4.43 带来水彩深海界面、动态壁纸和背景音乐，修复模组选择错位及游戏退出后启动按钮未刷新的问题。完整版优先从黄盘下载，GitHub 提供备用下载及适配 1.4.40-protogenoi.14 的组件补丁。",
   "downloadPages": [
     {
       "name": "黄盘",
@@ -94,22 +94,6 @@
       "sha256": "5b4826f6c7c6280b4033b49759d063ab66f7645aac4650c2f41c47c1c1ce3fa4",
       "gitHubTag": "v1.4.43",
       "fromVersion": "1.4.40-protogenoi.14"
-    },
-    {
-      "version": "1.4.50",
-      "fileName": "Ng4Terminal-1.4.50-win-x64.zip",
-      "bytes": 70040899,
-      "sha256": "d4d5c601bf163e0988bc943199ae85f54057c81d7bc8101490de5d839b7f505b",
-      "gitHubTag": "v1.4.50",
-      "url": "https://pan.huang1111.cn/f/EWnKU3/Ng4Terminal-1.4.50-win-x64.zip"
-    },
-    {
-      "version": "1.4.50",
-      "fileName": "ng4-terminal-component-1.4.43-to-1.4.50.zip",
-      "bytes": 1031526,
-      "sha256": "3c5e74bf7f5569095139701bbd907ebf898cd56c8db6c1fac384fe159c00b0c4",
-      "gitHubTag": "v1.4.50",
-      "fromVersion": "1.4.43"
     }
   ]
 }
