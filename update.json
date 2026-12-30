@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "latestVersion": "1.4.43",
-  "notes": "1.4.43 带来水彩深海界面、动态壁纸和背景音乐，修复模组选择错位及游戏退出后启动按钮未刷新的问题。完整版优先从黄盘下载，GitHub 提供备用下载及适配 1.4.40-protogenoi.14 的组件补丁。",
+  "latestVersion": "1.4.51",
+  "notes": "1.4.51 支持更多渠道的游戏识别、压缩包扫描和分状态换装，新增绯狱哥特主题，修复游戏内面板点击错位与关闭后菜单光标消失的问题。主程序特征失效后可确认使用 Steam 1.0.4.0 原版哈希，扩展角色、敌人及邪神剑资源识别。1.4.43 和 1.4.50 可使用对应组件补丁。",
   "downloadPages": [
     {
       "name": "黄盘",
@@ -94,6 +94,29 @@
       "sha256": "5b4826f6c7c6280b4033b49759d063ab66f7645aac4650c2f41c47c1c1ce3fa4",
       "gitHubTag": "v1.4.43",
       "fromVersion": "1.4.40-protogenoi.14"
+    },
+    {
+      "version": "1.4.51",
+      "fileName": "Ng4Terminal-1.4.51-win-x64.zip",
+      "bytes": 67675957,
+      "sha256": "03aa869b2128b60a2470f327654de261474b06f7d393b17ad1ecdfcb2b2f509f",
+      "gitHubTag": "v1.4.51"
+    },
+    {
+      "version": "1.4.51",
+      "fileName": "ng4-terminal-component-1.4.43-to-1.4.51.zip",
+      "bytes": 1021173,
+      "sha256": "00f23228dc55204c6d488c4c6d9afb675bc38b5f757ba0a1c7681ebf03c9a506",
+      "gitHubTag": "v1.4.51",
+      "fromVersion": "1.4.43"
+    },
+    {
+      "version": "1.4.51",
+      "fileName": "ng4-terminal-component-1.4.50-to-1.4.51.zip",
+      "bytes": 937871,
+      "sha256": "816f92ee8faffa9db1b7260aef5a8c61adedd6c5b369295c064df6e8ee69bbab",
+      "gitHubTag": "v1.4.51",
+      "fromVersion": "1.4.50"
     }
   ]
 }
