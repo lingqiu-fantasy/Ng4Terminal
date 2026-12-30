@@ -100,7 +100,8 @@
       "fileName": "Ng4Terminal-1.4.51-win-x64.zip",
       "bytes": 67675957,
       "sha256": "03aa869b2128b60a2470f327654de261474b06f7d393b17ad1ecdfcb2b2f509f",
-      "gitHubTag": "v1.4.51"
+      "gitHubTag": "v1.4.51",
+      "url": "https://pan.huang1111.cn/f/kNRZux/Ng4Terminal-1.4.51-win-x64.zip"
     },
     {
       "version": "1.4.51",
@@ -120,3 +121,4 @@
     }
   ]
 }
+
